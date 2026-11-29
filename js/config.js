@@ -29,7 +29,7 @@ const speakers = [
   {
     name: "Dr. Christine Huang",
     role: "Keynote Speaker",
-    title: "Founder & CEO, Quantum Life",
+    title: "Technology Transfer Director of Hong Kong Quantum AI Lab (HKU, InnoHK)",
     img: "christine-huang.png"
   },
   {
@@ -49,6 +49,12 @@ const speakers = [
     role: "Keynote Speaker",
     title: "Professor and Corresponding Member, the Russian Academy of Sciences",
     img: "alexey-moskalev.png"
+  },
+  {
+    name: "Prof. Guoyuan YANG",
+    role: "Keynote Speaker",
+    title: "K. C. Wong Chair Professor, Shanghai Jiao Tong University · Founding Associate Dean, Med-X Research Institute · Director, Institute of Rehabilitation",
+    img: "guoyuan-yang.png"
   },
   // {
   //   name: "David SHUM",
