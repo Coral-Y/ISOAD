@@ -39,12 +39,6 @@ const speakers = [
     img: "jiang-zhihong.png"
   },
   {
-    name: "Prof. Raju Kucherlapati",
-    role: "Keynote Speaker",
-    title: "Professor of Genetics, Harvard Medical School · Member of the National Academy of Medicine",
-    img: "raju-kucherlapati.png"
-  },
-  {
     name: "Prof. Yang LIU",
     role: "Keynote Speaker",
     title: "Co-Director of Research Institute of Federated Learning · Associate Professor, President Young Scholar, PolyU",
@@ -106,7 +100,7 @@ const speakers = [
   },
   {
     name: "Prof. Xue FENG",
-    role: ["Keynote Speaker", "Longevity & Lifestyle Medicine Training"],
+    role: "Keynote Speaker",
     title: "Executive Deputy Director, Center for Healthy Lifestyle Medicine, NCCD · Vice-Chair and Secretary-General, Expert Committee on Lifestyle Medicine, NCCD",
     img: "xue-feng.png"
   },
@@ -232,7 +226,7 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "10:15–10:45", title: "Keynote Speech 1", speaker: { name: "Prof. Dean Felsher", bio: "Stanford University" } },
+                      { time: "10:15–10:45", title: "Reversing Cancer, Unlocking Longevity through AI Multiomics", speaker: { name: "Prof. Dean Felsher", bio: "Stanford University" } },
                       { time: "10:45–11:15", title: "Keynote Speech 2", speaker: { name: "Prof. Raju Kucherlapati", bio: "Harvard Medical School" } },
                       { time: "11:15–11:45", title: "Keynote Speech 3", speaker: { name: "Prof. Alexey Moskalev", bio: "Russian Academy of Sciences" } },
                       { time: "11:45–12:15", title: "Keynote Speech 4", speaker: { name: "Prof. Zhihong JIANG", bio: "Macau University of Science and Technology" } }
@@ -247,9 +241,9 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "10:30–11:00", title: "What Is Longevity Medicine?", speaker: { name: "Prof. Evelyne Bischof", bio: "Longevity Medicine Society" } },
-                      { time: "11:00–11:30", title: "What Is Lifestyle Medicine and Its Progress?", speaker: { name: "Prof. Xue FENG", bio: "National Center for Cardiovascular Diseases (NCCD)" } },
-                      { time: "11:30–12:00", title: "Biomarkers of Aging", speaker: { name: "Prof. Steve Horvath (Online)", bio: "UCLA" } },
+                      { time: "10:30–11:15", title: "Healthspan Medicine in Clinical Practice and Education", speaker: { name: "Prof. Evelyne Bischof", bio: "Healthy Longevity Medicine Society" } },
+                      { time: "11:15–11:30", title: "Biomarkers of Aging", speaker: { name: "Prof. Steve Horvath (Online)", bio: "UCLA" } },
+                      { time: "11:30–12:00", title: "Biomarkers of Aging", speaker: { name: "Dr. Edwin Lau", bio: "GHK" } },
                       { time: "12:00–12:30", title: "Reproductive Longevity", speaker: { name: "Dr. Kenneth MAO", bio: "Union Reproductive Medicine Centre" } }
                     ]
                   }
@@ -274,14 +268,14 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "14:00–15:00", title: "Keynote Speech 5", speaker: { name: "Prof. Weimo ZHU", bio: "University of Illinois Urbana-Champaign" } },
-                      { time: "15:00–15:30", title: "Keynote Speech 6", speaker: { name: "Prof. Xue FENG", bio: "National Center for Cardiovascular Diseases (NCCD)" } },
+                      { time: "14:00–15:00", title: "Beyond Lifespan: Physical Activity, Fitness and Healthy Ageing in the AI Era", speaker: { name: "Prof. Weimo ZHU", bio: "University of Illinois Urbana-Champaign" } },
+                      { time: "15:00–15:30", title: "Lifestyle Medicine: Redrawing the Boundaries of Medicine for the Future", speaker: { name: "Prof. Xue FENG", bio: "National Center for Cardiovascular Diseases (NCCD)" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "15:50–16:20", title: "Keynote Speech 7", speaker: { name: "Prof. Jiankang ZHU", bio: "Macau University of Science and Technology" } },
                       { time: "16:20–16:50", title: "Keynote Speech 8", speaker: { name: "Prof. Qiang YANG", bio: "PolyU Academy for Artificial Intelligence" } },
                       { time: "16:50–17:10", title: "Keynote Speech 9", speaker: { name: "Prof. Xue BAI", bio: "Faculty of Health and Social Sciences, PolyU" } },
-                      { time: "17:10–17:30", title: "Keynote Speech 10", speaker: { name: "Prof. Mingguang HE", bio: "The Hong Kong Polytechnic University" } },
-                      { time: "17:30–17:50", title: "Keynote Speech 11", speaker: { name: "Prof. Yongping ZHENG", bio: "The Hong Kong Polytechnic University" } },
+                      { time: "17:10–17:30", title: "Development of an AI Agent for Diabetes Self-Management in Primary Health Care", speaker: { name: "Prof. YANG Lin", bio: "The Hong Kong Polytechnic University" } },
+                      { time: "17:30–17:50", title: "Smart*HAPPI Ageing: Healthy, Active, Positive, Prepared and Independent", speaker: { name: "Prof. Yongping ZHENG", bio: "The Hong Kong Polytechnic University" } },
                       { time: "17:50–17:55", tag: "Closing", title: "Closing Remarks", speaker: { name: "Prof. David SHUM", bio: "The Hong Kong Polytechnic University" } }
                     ]
                   }
@@ -290,15 +284,15 @@ const program = [
               {
                 label: "Training & Presentation Venue",
                 title: "Lecture Room (GH201)",
-                meta: "14:00–17:50",
+                meta: "14:00–17:05",
                 sections: [
                   {
                     talks: [
                       { time: "14:00–14:30", title: "Drug Repurposing, Nutrition, and Scientific Progress", speaker: { name: "Prof. Yuxuan LYU", bio: "Southern University of Science and Technology" } },
                       { time: "14:30–15:00", title: "MRI Applications in Health Screening", speaker: { name: "Dr. Matthew NGAN", bio: "iRad Medical Diagnostic Centre" } },
-                      { time: "15:00–15:30", title: "Healthspan Medicine in Clinical Practice and Education", speaker: { name: "Prof. Evelyne Bischof", bio: "Sheba Medical Center" } },
+                      { time: "15:00–15:30", title: "Longevity Medicine in Practice (1)", speaker: { name: "Dr. Wanviput Sanphasitvong", bio: "Vitallife, Bumrungrad International Hospital" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "15:50–16:20", title: "Longevity Medicine in Practice (2)", speaker: { name: "Dr. Wanviput Sanphasitvong", bio: "Vitallife, Bumrungrad International Hospital" } },
+                      { time: "15:50–16:20", title: "Longevity Medicine in Practice (2)", speaker: { name: "Mr. Bohuai WU", bio: "Quantum Life" } },
                       { time: "16:20–17:05", title: "What Is Longevity Coaching and Communication?", speaker: { name: "Ms. Iva NG", bio: "Asia Longevity Professional Association" } },
                       { time: "17:05–17:50", tag: "Panel Discussion", title: "The Future of Longevity and Lifestyle Medicine" }
                     ]
