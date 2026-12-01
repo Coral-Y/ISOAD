@@ -337,7 +337,6 @@ const program = [
   },
   {
     id: "day2",
-    hidden: true,
     label: "Day 2 · Sat, Dec 5",
     periods: [
       {
@@ -358,7 +357,7 @@ const program = [
                       { time: "09:30–10:00", title: "Decoding Ageing: Connecting Proteolysis, the Gut Microbiota and Brain–Body Health", speaker: { name: "Dr. Pallavi ASTHANA", bio: "CMTR, HKBU" } },
                       { time: "10:00–10:30", title: "Keynote Speech 3", speaker: { name: "Dr. Christine HUANG", bio: "Hong Kong Quantum AI Lab (HKU, InnoHK)" } },
                       { time: "10:30–10:50", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "10:50–11:20", title: "Keynote Speech 4", speaker: { name: "Insilico Medicine" } },
+                      { time: "10:50–11:20", title: "Keynote Speech 4", speaker: { name: "Dr. Eric CHEN", bio: "Insilico Medicine" } },
                       { time: "11:20–11:50", title: "Keynote Speech 5", speaker: { name: "Dr. Max Unfried" } }
                     ]
                   }
@@ -374,7 +373,7 @@ const program = [
                       { time: "09:00–09:20", title: "Sex Matters: Revisiting the Obesity Paradox in Cognitive Impairment in Rural China", speaker: { name: "Junjie Hao", bio: "Zhengzhou University College of Public Health" } },
                       { time: "09:20–09:40", title: "Imaging-Based Phenotyping and Lifestyle Factors Associated with Aging and Mortality in Fatty Liver Disease", speaker: { name: "Yanqiu Huang", bio: "The First Affiliated Hospital of Nanjing Medical University" } },
                       { time: "09:40–10:00", title: "MRI-informed subtyping identifies distinct muscle-adiposity patterns and prospective clinical risks in probable sarcopenia", speaker: { name: "Baitao Liu", bio: "Department of Orthopedic Surgery, Peking Union Medical College Hospital, Peking Union Medical College and Chinese Academy of Medical Sciences" } },
-                      { time: "10:00–10:20", title: "☕ Refreshments & Networking", speaker: { name: "All Participants" }, isBreak: true },
+                      { time: "10:00–10:20", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "10:20–10:40", title: "Association of Plasma Angiopoietin-like Protein 2 With Incident Disability Among Older Adults", speaker: { name: "Wenjing Zhao", bio: "Southern University of Science and Technology" } },
                       { time: "10:40–11:00", title: "Theoretical Mechanisms and Empirical Research on Digital and Data-Driven Exercise Interventions for People with Diabetes in the Community", speaker: { name: "Jing Chuo", bio: "Taiyuan University of Technology" } },
                       { time: "11:00–11:20", title: "Tai Chi Intervention on Sleep Disorders in Older Adults with Different Metabolic Phenotypes: A Mediating Mechanism", speaker: { name: "Xiaoqin Zhao", bio: "College of Physical Education and Health Engineering, Taiyuan University of Technology" } }
