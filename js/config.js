@@ -23,7 +23,7 @@ const speakers = [
   {
     name: "Dr. Eric CHEN",
     role: "Keynote Speaker",
-    title: "Senior Application Scientist",
+    title: "Senior Application Scientist, Insilico Medicine",
     img: "eric-chen.png"
   },
   {
