@@ -44,12 +44,12 @@ const speakers = [
     title: "Co-Director of Research Institute of Federated Learning · Associate Professor, President Young Scholar, PolyU",
     img: "liu-yang.png"
   },
-  // {
-  //   name: "Prof. Lin YANG",
-  //   role: "Keynote Speaker",
-  //   title: "Professor, The Hong Kong Polytechnic University",
-  //   img: "lin-yang.png"
-  // },
+  {
+    name: "Prof. Lin YANG",
+    role: "Keynote Speaker",
+    title: "Professor, The Hong Kong Polytechnic University",
+    img: "lin-yang.png"
+  },
   {
     name: "Prof. Alexey Moskalev",
     role: "Keynote Speaker",
@@ -74,12 +74,12 @@ const speakers = [
   //   title: "Head of Wellness, PURE Group",
   //   img: "lona-shiu.png"
   // },
-  // {
-  //   name: "Prof. David SHUM",
-  //   role: "Keynote Speaker",
-  //   title: "Professor, The Hong Kong Polytechnic University",
-  //   img: "david-shum.png"
-  // },
+  {
+    name: "Prof. David SHUM",
+    role: "Keynote Speaker",
+    title: "Professor, The Hong Kong Polytechnic University",
+    img: "david-shum.png"
+  },
   {
     name: "Dr. Matthew NGAN",
     role: "Longevity & Lifestyle Medicine Training",
