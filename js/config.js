@@ -408,7 +408,7 @@ const program = [
                       { time: "14:30–15:00", title: "Keynote Speech 7", speaker: { name: "Prof. Yang LIU", bio: "The Hong Kong Polytechnic University" } },
                       { time: "15:00–15:30", title: "Predicting Biological Trajectories Across Scales", speaker: { name: "Mr. Barry WANG", bio: "Quantum Life" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "15:50–16:30", tag: "Roundtable Discussion", title: "Applications of AI for Science & Health" },
+                      { time: "15:50–16:30", tag: "Panel Discussion", title: "Application of AI for Science & Health", note: "<strong>Dr. Max UNFRIED</strong> — National University of Singapore · <strong>Dr. Eric CHEN</strong> — Insilico Medicine · <strong>Prof. Yang LIU</strong> — PolyU · <strong>Mr. Barry WANG</strong> — Quantum Life" },
                       { time: "16:30–17:00", tag: "Award", title: "Best Poster Award" },
                       { time: "17:00–17:10", tag: "Closing", title: "Closing Remark" }
                     ]
