@@ -326,9 +326,9 @@ const program = [
                     talks: [
                       { time: "14:00–14:30", title: "Drug Repurposing, Nutrition, and Scientific Progress", speaker: { name: "Prof. Yuxuan LYU", bio: "Southern University of Science and Technology" } },
                       { time: "14:30–15:00", title: "MRI Applications in Health Screening", speaker: { name: "Dr. Matthew NGAN", bio: "iRad Medical Diagnostic Centre" } },
-                      { time: "15:00–15:30", title: "Longevity Medicine in Practice (1)", speaker: { name: "Dr. Wanviput Sanphasitvong", bio: "Vitallife, Bumrungrad International Hospital" } },
+                      { time: "15:00–15:30", title: "Longevity Medicine in Practice", speaker: { name: "Dr. Wanviput Sanphasitvong", bio: "Vitallife, Bumrungrad International Hospital" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "15:50–16:20", title: "Longevity Medicine in Practice (2)", speaker: { name: "Mr. Bohuai WU", bio: "Quantum Life" } },
+                      { time: "15:50–16:20", title: "From Multi-Omics Reports to Clinical Decisions: Grounded AI in Longevity Medicine", speaker: { name: "Mr. Bohuai WU", bio: "Quantum Life" } },
                       { time: "16:20–17:05", title: "What Is Longevity Coaching and Communication?", speaker: { name: "Ms. Iva Ng", bio: "Asia Longevity Professional Association" } },
                       { time: "17:05–17:50", tag: "Panel Discussion", title: "The Future of Longevity Medicine", note: "<strong>Ms. Lona SHIU</strong> — PURE Group · <strong>Ms. Delia Leung</strong> — Mindful Movement · <strong>Dr. Edwin Lau</strong> — Gleneagles Hospital Hong Kong" }
                     ]
@@ -406,7 +406,7 @@ const program = [
                     talks: [
                       { time: "14:00–14:30", title: "Keynote Speech 6", speaker: { name: "Prof. Yuxuan LYU", bio: "Southern University of Science and Technology" } },
                       { time: "14:30–15:00", title: "Keynote Speech 7", speaker: { name: "Prof. Yang LIU", bio: "The Hong Kong Polytechnic University" } },
-                      { time: "15:00–15:30", title: "Keynote Speech 8", speaker: { name: "Mr. Barry WANG", bio: "Quantum Life" } },
+                      { time: "15:00–15:30", title: "Predicting Biological Trajectories Across Scales", speaker: { name: "Mr. Barry WANG", bio: "Quantum Life" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "15:50–16:30", tag: "Roundtable Discussion", title: "Applications of AI for Science & Health" },
                       { time: "16:30–17:00", tag: "Award", title: "Best Poster Award" },
