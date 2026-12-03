@@ -57,7 +57,7 @@ const speakers = [
     img: "alexey-moskalev.png"
   },
   {
-    name: "Dr. Guoyuan YANG",
+    name: "Prof. Guoyuan YANG",
     role: "Keynote Speaker",
     title: "K. C. Wong Chair Professor, Shanghai Jiao Tong University · Founding Associate Dean, Med-X Research Institute · Director, Institute of Rehabilitation",
     img: "guoyuan-yang.png"
@@ -359,12 +359,12 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "09:00–09:30", title: "Keynote Speech 1", speaker: { name: "Dr. Guoyuan YANG", bio: "Shanghai Jiao Tong University" } },
+                      { time: "09:00–09:30", title: "Keynote Speech 1", speaker: { name: "Prof. Guoyuan YANG", bio: "Shanghai Jiao Tong University" } },
                       { time: "09:30–10:00", title: "Decoding Ageing: Connecting Proteolysis, the Gut Microbiota and Brain–Body Health", speaker: { name: "Dr. Pallavi Asthana", bio: "CMTR, HKBU" } },
                       { time: "10:00–10:30", title: "Keynote Speech 3", speaker: { name: "Dr. Christine HUANG", bio: "Hong Kong Quantum AI Lab (HKU, InnoHK)" } },
                       { time: "10:30–10:50", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "10:50–11:20", title: "Keynote Speech 4", speaker: { name: "Dr. Eric CHEN", bio: "Insilico Medicine" } },
-                      { time: "11:20–11:50", title: "Keynote Speech 5", speaker: { name: "Dr. Max Unfried" } }
+                      { time: "11:20–11:50", title: "Lipids in Aging and Disease: From Biomarkers to Drug Targets to Extend Maximum Lifespan", speaker: { name: "Dr. Max Unfried", bio: "National University of Singapore" } }
                     ]
                   }
                 ]
@@ -405,7 +405,7 @@ const program = [
                   {
                     talks: [
                       { time: "14:00–14:30", title: "Keynote Speech 6", speaker: { name: "Prof. Yuxuan LYU", bio: "Southern University of Science and Technology" } },
-                      { time: "14:30–15:00", title: "Keynote Speech 7", speaker: { name: "RIFL Team" } },
+                      { time: "14:30–15:00", title: "Keynote Speech 7", speaker: { name: "Prof. Yang LIU", bio: "The Hong Kong Polytechnic University" } },
                       { time: "15:00–15:30", title: "Keynote Speech 8", speaker: { name: "Mr. Barry WANG", bio: "Quantum Life" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "15:50–16:30", tag: "Roundtable Discussion", title: "Applications of AI in Health Assessment, and Precision Medicine" },
