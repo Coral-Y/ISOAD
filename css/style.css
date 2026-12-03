@@ -189,8 +189,10 @@ h2 { font-size: clamp(26px, 4vw, 40px); }
 
 /* Program */
 .program-venues { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; max-width: 760px; margin: 0 auto 38px; }
-.program-venue { padding: 22px; text-align: center; }
+.program-venue { padding: 22px; text-align: center; color: var(--text); font: inherit; cursor: pointer; transition: transform .15s ease, border-color .15s ease; }
+.program-venue:hover { transform: translateY(-2px); border-color: var(--brand); }
 .program-venue h3 { margin: 4px 0 0; font-size: 19px; }
+.program-venue-action { display: block; margin-top: 8px; color: var(--brand); font-size: 13px; font-weight: 700; }
 .day-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 34px; }
 .day-tab { background: var(--card); border: 1px solid var(--border); color: var(--muted); padding: 12px 20px; border-radius: 999px; cursor: pointer; font-weight: 700; }
 .day-tab.active { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #ffffff; border-color: transparent; }
@@ -247,6 +249,10 @@ h2 { font-size: clamp(26px, 4vw, 40px); }
 .topic-popover-close:hover { color: var(--text); }
 .topic-popover ol, .topic-popover ul { margin: 0; padding-left: 22px; display: grid; gap: 6px; color: var(--muted); }
 .topic-popover ul { list-style: disc; }
+.venue-map-popover { width: min(960px, calc(100% - 32px)); max-height: calc(100vh - 32px); overflow: auto; padding: 18px; }
+.venue-map-image-link { display: block; }
+.venue-map-popover img { width: 100%; height: auto; border-radius: 8px; }
+.venue-map-hint { margin: 8px 0 0; text-align: center; color: var(--muted); font-size: 12px; }
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); background: var(--bg-soft); padding: 40px 0; margin-top: 20px; }
@@ -269,6 +275,7 @@ h2 { font-size: clamp(26px, 4vw, 40px); }
   .nav-toggle { display: inline-block; }
 }
 @media (max-width: 640px) {
+  .venue-map-popover { width: calc(100% - 16px); max-height: calc(100vh - 16px); padding: 10px; }
   .grid.cols-3, .grid.cols-4 { grid-template-columns: 1fr; }
   .committee-grid { grid-template-columns: 1fr; gap: 28px; }
   .tickets { grid-template-columns: 1fr; }
