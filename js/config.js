@@ -66,7 +66,7 @@ const speakers = [
     name: "Dr. Max Unfried",
     role: "Keynote Speaker",
     title: "Research Fellow, National University of Singapore (NUS)",
-    img: "max-unfried.png"
+    img: "max-unfried.jpg"
   },
   // {
   //   name: "Ms. Lona SHIU",
