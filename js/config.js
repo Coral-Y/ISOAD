@@ -68,12 +68,12 @@ const speakers = [
     title: "Research Fellow, National University of Singapore (NUS)",
     img: "max-unfried.jpg"
   },
-  // {
-  //   name: "Ms. Lona SHIU",
-  //   role: "Keynote Speaker",
-  //   title: "Head of Wellness, PURE Group",
-  //   img: "lona-shiu.png"
-  // },
+  {
+    name: "Ms. Lona SHIU",
+    role: "Keynote Speaker",
+    title: "Head of Wellness, PURE Group",
+    img: "lona-shiu.png"
+  },
   {
     name: "Prof. David SHUM",
     role: "Keynote Speaker",
@@ -140,12 +140,12 @@ const speakers = [
     title: "Research Assistant Professor, Prof. Wong Xavier's Lab, CMTR, HKBU",
     img: "pallavi-asthana.png"
   },
-  // {
-  //   name: "Mr. Barry WANG",
-  //   role: "Keynote Speaker",
-  //   title: "Director of Technology, Quantum Life",
-  //   img: "barry-wang.png"
-  // },
+  {
+    name: "Mr. Barry WANG",
+    role: "Keynote Speaker",
+    title: "Director of Technology, Quantum Life",
+    img: "barry-wang.png"
+  },
   {
     name: "Ms. Delia Leung",
     role: "Longevity & Lifestyle Medicine Training",
@@ -176,12 +176,12 @@ const speakers = [
     title: "Business Development Director, Vitallife Scientific Wellness Center, Bumrungrad International Hospital · CEO, LifestyleTech Solution Co., Ltd.",
     img: "wanviput-sanphasitvong.jpg"
   },
-  // {
-  //   name: "Mr. Bohuai WU",
-  //   role: "Longevity & Lifestyle Medicine Training",
-  //   title: "Product Lead, Quantum Life",
-  //   img: "bohuai-wu.png"
-  // },
+  {
+    name: "Mr. Bohuai WU",
+    role: "Longevity & Lifestyle Medicine Training",
+    title: "Product Lead, Quantum Life",
+    img: "bohuai-wu.png"
+  },
 ];
 
 // Ticket / payment data
