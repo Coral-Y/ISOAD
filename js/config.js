@@ -264,7 +264,7 @@ const program = [
                   {
                     talks: [
                       { time: "10:15–10:45", title: "Reversing Cancer, Unlocking Longevity through AI Multiomics", speaker: { name: "Prof. Dean W. Felsher", bio: "Stanford University" } },
-                      { time: "10:45–11:15", title: "Keynote Speech 2", speaker: { name: "Prof. Alexey Moskalev", bio: "Russian Academy of Sciences" } },
+                      { time: "10:45–11:15", title: "Healthy Longevity Medicine: A View from Russia", speaker: { name: "Prof. Alexey Moskalev", bio: "Russian Academy of Sciences" } },
                       { time: "11:15–11:45", title: "tRNA Epitranscriptional Modifications in Disease Diagnosis and Treatment", speaker: { name: "Prof. Zhihong JIANG", bio: "Macau University of Science and Technology" } }
                     ]
                   }
@@ -308,7 +308,7 @@ const program = [
                       { time: "15:05–15:35", title: "Lifestyle Medicine: Redrawing the Boundaries of Medicine for the Future", speaker: { name: "Prof. Xue FENG", bio: "National Center for Cardiovascular Diseases (NCCD)" } },
                       { time: "15:35–15:55", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "15:55–16:25", title: "Keynote Speech 7", speaker: { name: "Prof. Jiankang ZHU", bio: "Macau University of Science and Technology" } },
-                      { time: "16:30–17:00", title: "Keynote Speech 8", speaker: { name: "Prof. Qiang YANG", bio: "PolyU Academy for Artificial Intelligence" } },
+                      { time: "16:30–17:00", title: "Federated Learning and Large Language Models", speaker: { name: "Prof. Qiang YANG", bio: "PolyU Academy for Artificial Intelligence" } },
                       { time: "17:00–17:20", title: "Advancing Healthy and Active Ageing: From Longitudinal Evidence to Innovative, Policy-Shaping Interventions.", speaker: { name: "Prof. Xue BAI", bio: "Faculty of Health and Social Sciences, PolyU" } },
                       { time: "17:20–17:40", title: "Development of an AI Agent for Diabetes Self-Management in Primary Health Care", speaker: { name: "Prof. Lin YANG", bio: "The Hong Kong Polytechnic University" } },
                       { time: "17:45–18:05", title: "Smart*HAPPI Ageing: Healthy, Active, Positive, Prepared and Independent", speaker: { name: "Prof. Yongping ZHENG", bio: "The Hong Kong Polytechnic University" } },
