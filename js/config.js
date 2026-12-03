@@ -71,7 +71,7 @@ const speakers = [
   {
     name: "Ms. Lona SHIU",
     role: "Keynote Speaker",
-    title: "Head of Wellness, PURE Group",
+    title: "Regional Head of Wellness, PURE Group",
     img: "lona-shiu.png"
   },
   {
