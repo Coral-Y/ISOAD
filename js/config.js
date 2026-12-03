@@ -330,7 +330,7 @@ const program = [
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
                       { time: "15:50–16:20", title: "Longevity Medicine in Practice (2)", speaker: { name: "Mr. Bohuai WU", bio: "Quantum Life" } },
                       { time: "16:20–17:05", title: "What Is Longevity Coaching and Communication?", speaker: { name: "Ms. Iva Ng", bio: "Asia Longevity Professional Association" } },
-                      { time: "17:05–17:50", tag: "Panel Discussion", title: "The Future of Longevity Medicine" }
+                      { time: "17:05–17:50", tag: "Panel Discussion", title: "The Future of Longevity Medicine", note: "<strong>Ms. Lona SHIU</strong> — PURE Group · <strong>Ms. Delia Leung</strong> — Mindful Movement · <strong>Dr. Edwin Lau</strong> — Gleneagles Hospital Hong Kong" }
                     ]
                   }
                 ]
@@ -376,13 +376,13 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "09:00–09:20", title: "Sex Matters: Revisiting the Obesity Paradox in Cognitive Impairment in Rural China", speaker: { name: "Junjie Hao", bio: "Zhengzhou University College of Public Health" } },
-                      { time: "09:20–09:40", title: "Imaging-Based Phenotyping and Lifestyle Factors Associated with Aging and Mortality in Fatty Liver Disease", speaker: { name: "Yanqiu Huang", bio: "The First Affiliated Hospital of Nanjing Medical University" } },
-                      { time: "09:40–10:00", title: "MRI-informed subtyping identifies distinct muscle-adiposity patterns and prospective clinical risks in probable sarcopenia", speaker: { name: "Baitao Liu", bio: "Department of Orthopedic Surgery, Peking Union Medical College Hospital, Peking Union Medical College and Chinese Academy of Medical Sciences" } },
+                      { time: "09:00–09:20", title: "Sex Matters: Revisiting the Obesity Paradox in Cognitive Impairment in Rural China", speaker: { name: "Junjie HAO", bio: "Zhengzhou University College of Public Health" } },
+                      { time: "09:20–09:40", title: "Imaging-Based Phenotyping and Lifestyle Factors Associated with Aging and Mortality in Fatty Liver Disease", speaker: { name: "Yanqiu HUANG", bio: "The First Affiliated Hospital of Nanjing Medical University" } },
+                      { time: "09:40–10:00", title: "MRI-informed subtyping identifies distinct muscle-adiposity patterns and prospective clinical risks in probable sarcopenia", speaker: { name: "Baitao LIU", bio: "Department of Orthopedic Surgery, Peking Union Medical College Hospital, Peking Union Medical College and Chinese Academy of Medical Sciences" } },
                       { time: "10:00–10:20", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "10:20–10:40", title: "Association of Plasma Angiopoietin-like Protein 2 With Incident Disability Among Older Adults", speaker: { name: "Wenjing Zhao", bio: "Southern University of Science and Technology" } },
-                      { time: "10:40–11:00", title: "Theoretical Mechanisms and Empirical Research on Digital and Data-Driven Exercise Interventions for People with Diabetes in the Community", speaker: { name: "Jing Chuo", bio: "Taiyuan University of Technology" } },
-                      { time: "11:00–11:20", title: "Tai Chi Intervention on Sleep Disorders in Older Adults with Different Metabolic Phenotypes: A Mediating Mechanism", speaker: { name: "Xiaoqin Zhao", bio: "College of Physical Education and Health Engineering, Taiyuan University of Technology" } }
+                      { time: "10:20–10:40", title: "Association of Plasma Angiopoietin-like Protein 2 With Incident Disability Among Older Adults", speaker: { name: "Wenjing ZHAO", bio: "Southern University of Science and Technology" } },
+                      { time: "10:40–11:00", title: "Theoretical Mechanisms and Empirical Research on Digital and Data-Driven Exercise Interventions for People with Diabetes in the Community", speaker: { name: "Jing CHUO", bio: "Taiyuan University of Technology" } },
+                      { time: "11:00–11:20", title: "Tai Chi Intervention on Sleep Disorders in Older Adults with Different Metabolic Phenotypes: A Mediating Mechanism", speaker: { name: "Xiaoqin ZHAO", bio: "College of Physical Education and Health Engineering, Taiyuan University of Technology" } }
                     ]
                   }
                 ]
@@ -408,7 +408,7 @@ const program = [
                       { time: "14:30–15:00", title: "Keynote Speech 7", speaker: { name: "Prof. Yang LIU", bio: "The Hong Kong Polytechnic University" } },
                       { time: "15:00–15:30", title: "Keynote Speech 8", speaker: { name: "Mr. Barry WANG", bio: "Quantum Life" } },
                       { time: "15:30–15:50", title: "☕ Afternoon Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "15:50–16:30", tag: "Roundtable Discussion", title: "Applications of AI in Health Assessment, and Precision Medicine" },
+                      { time: "15:50–16:30", tag: "Roundtable Discussion", title: "Applications of AI for Science & Health" },
                       { time: "16:30–17:00", tag: "Award", title: "Best Poster Award" },
                       { time: "17:00–17:10", tag: "Closing", title: "Closing Remark" }
                     ]
@@ -422,9 +422,9 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "14:00–14:20", title: "The Multidimensional Genetic and Spatiocellular Architecture of Bone–Cardiovascular Aging", speaker: { name: "Yunqiao Zhou", bio: "Dongzhimen Hospital, Beijing University of Chinese Medicine" } },
-                      { time: "14:20–14:40", title: "CXCL8-associated monocytes reveal metabolic remodeling beyond physiological aging in postmenopausal osteoporosis", speaker: { name: "Xiaopei Yang", bio: "Chinese PLA General Hospital" } },
-                      { time: "14:40–15:00", title: "HFD-induced lipid uptake in adipose tissue macrophages drives bone loss through histone acetylation-mediated SRGN transcription", speaker: { name: "Keyu Meng", bio: "The Hong Kong Polytechnic University" } }
+                      { time: "14:00–14:20", title: "The Multidimensional Genetic and Spatiocellular Architecture of Bone–Cardiovascular Aging", speaker: { name: "Yunqiao ZHOU", bio: "Dongzhimen Hospital, Beijing University of Chinese Medicine" } },
+                      { time: "14:20–14:40", title: "CXCL8-associated monocytes reveal metabolic remodeling beyond physiological aging in postmenopausal osteoporosis", speaker: { name: "Xiaopei YANG", bio: "Chinese PLA General Hospital" } },
+                      { time: "14:40–15:00", title: "HFD-induced lipid uptake in adipose tissue macrophages drives bone loss through histone acetylation-mediated SRGN transcription", speaker: { name: "Keyu MENG", bio: "The Hong Kong Polytechnic University" } }
                     ]
                   }
                 ]
