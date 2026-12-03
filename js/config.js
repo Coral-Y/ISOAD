@@ -265,7 +265,7 @@ const program = [
                     talks: [
                       { time: "10:15–10:45", title: "Reversing Cancer, Unlocking Longevity through AI Multiomics", speaker: { name: "Prof. Dean W. Felsher", bio: "Stanford University" } },
                       { time: "10:45–11:15", title: "Keynote Speech 2", speaker: { name: "Prof. Alexey Moskalev", bio: "Russian Academy of Sciences" } },
-                      { time: "11:15–11:45", title: "Keynote Speech 3", speaker: { name: "Prof. Zhihong JIANG", bio: "Macau University of Science and Technology" } }
+                      { time: "11:15–11:45", title: "tRNA Epitranscriptional Modifications in Disease Diagnosis and Treatment", speaker: { name: "Prof. Zhihong JIANG", bio: "Macau University of Science and Technology" } }
                     ]
                   }
                 ]
