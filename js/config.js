@@ -62,12 +62,12 @@ const speakers = [
     title: "K. C. Wong Chair Professor, Shanghai Jiao Tong University · Founding Associate Dean, Med-X Research Institute · Director, Institute of Rehabilitation",
     img: "guoyuan-yang.png"
   },
-  // {
-  //   name: "Dr. Max Unfried",
-  //   role: "Keynote Speaker",
-  //   title: "Research Fellow, Healthy Longevity Translational Research Programme, National University of Singapore",
-  //   img: "max-unfried.png"
-  // },
+  {
+    name: "Dr. Max Unfried",
+    role: "Keynote Speaker",
+    title: "Research Fellow, National University of Singapore (NUS)",
+    img: "max-unfried.png"
+  },
   // {
   //   name: "Ms. Lona SHIU",
   //   role: "Keynote Speaker",
@@ -363,7 +363,7 @@ const program = [
                       { time: "09:30–10:00", title: "Decoding Ageing: Connecting Proteolysis, the Gut Microbiota and Brain–Body Health", speaker: { name: "Dr. Pallavi Asthana", bio: "CMTR, HKBU" } },
                       { time: "10:00–10:30", title: "Keynote Speech 3", speaker: { name: "Dr. Christine HUANG", bio: "Hong Kong Quantum AI Lab (HKU, InnoHK)" } },
                       { time: "10:30–10:50", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
-                      { time: "10:50–11:20", title: "Keynote Speech 4", speaker: { name: "Dr. Eric CHEN", bio: "Insilico Medicine" } },
+                      { time: "10:50–11:20", title: "Frontier AI for Drug Discovery And Longevity", speaker: { name: "Dr. Eric CHEN", bio: "Insilico Medicine" } },
                       { time: "11:20–11:50", title: "Lipids in Aging and Disease: From Biomarkers to Drug Targets to Extend Maximum Lifespan", speaker: { name: "Dr. Max Unfried", bio: "National University of Singapore" } }
                     ]
                   }
