@@ -376,7 +376,7 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "09:00–09:20", title: "Sex Matters: Revisiting the Obesity Paradox in Cognitive Impairment in Rural China", speaker: { name: "Junjie HAO", bio: "Zhengzhou University College of Public Health" } },
+                      { time: "09:00–09:20", title: "The Multidimensional Genetic and Spatiocellular Architecture of Bone–Cardiovascular Aging", speaker: { name: "Yunqiao ZHOU", bio: "Dongzhimen Hospital, Beijing University of Chinese Medicine" } },
                       { time: "09:20–09:40", title: "Imaging-Based Phenotyping and Lifestyle Factors Associated with Aging and Mortality in Fatty Liver Disease", speaker: { name: "Yanqiu HUANG", bio: "The First Affiliated Hospital of Nanjing Medical University" } },
                       { time: "09:40–10:00", title: "MRI-informed subtyping identifies distinct muscle-adiposity patterns and prospective clinical risks in probable sarcopenia", speaker: { name: "Baitao LIU", bio: "Department of Orthopedic Surgery, Peking Union Medical College Hospital, Peking Union Medical College and Chinese Academy of Medical Sciences" } },
                       { time: "10:00–10:20", title: "☕ Morning Break", speaker: { name: "All Participants" }, isBreak: true },
@@ -422,7 +422,7 @@ const program = [
                 sections: [
                   {
                     talks: [
-                      { time: "14:00–14:20", title: "The Multidimensional Genetic and Spatiocellular Architecture of Bone–Cardiovascular Aging", speaker: { name: "Yunqiao ZHOU", bio: "Dongzhimen Hospital, Beijing University of Chinese Medicine" } },
+                      { time: "14:00–14:20", title: "Sex Matters: Revisiting the Obesity Paradox in Cognitive Impairment in Rural China", speaker: { name: "Junjie HAO", bio: "Zhengzhou University College of Public Health" } },
                       { time: "14:20–14:40", title: "CXCL8-associated monocytes reveal metabolic remodeling beyond physiological aging in postmenopausal osteoporosis", speaker: { name: "Xiaopei YANG", bio: "Chinese PLA General Hospital" } },
                       { time: "14:40–15:00", title: "HFD-induced lipid uptake in adipose tissue macrophages drives bone loss through histone acetylation-mediated SRGN transcription", speaker: { name: "Keyu MENG", bio: "The Hong Kong Polytechnic University" } }
                     ]
