@@ -12,6 +12,27 @@
   }
 })();
 
+// Open the photo links popover from a shareable URL.
+(function () {
+  const photos = document.getElementById("photo-links");
+  const about = document.getElementById("about");
+  if (!photos || typeof photos.showPopover !== "function") return;
+
+  function openPhotosFromHash() {
+    if (window.location.hash === "#photos" && !photos.matches(":popover-open")) {
+      if (about) about.scrollIntoView({ block: "start" });
+      window.setTimeout(function () {
+        if (window.location.hash === "#photos" && !photos.matches(":popover-open")) {
+          photos.showPopover();
+        }
+      }, about ? 500 : 0);
+    }
+  }
+
+  openPhotosFromHash();
+  window.addEventListener("hashchange", openPhotosFromHash);
+})();
+
 // Program rendering (data comes from js/config.js)
 (function () {
   const tabsEl = document.getElementById("program-tabs");
